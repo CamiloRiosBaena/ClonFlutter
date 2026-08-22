@@ -37,3 +37,9 @@ También puede ejecutarse directamente en el navegador mediante:
 ```bash
 flutter run -d chrome
 ```
+
+# Enlace de la we
+```bash
+https://camiloriosbaena.github.io/ClonFlutter/
+```
+Una vez dentro de la pagina presionamos f12 y nos ponemos en modo vista movil 
